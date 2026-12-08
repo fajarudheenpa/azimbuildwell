@@ -1,0 +1,14 @@
+# Rejected template-style draft (kept locally, not part of the site)
+index-v2.html
+css/v2.css
+js/v2.js
+_source/home-v2.js
+
+# Old helper scripts — the photos are already in assets/img
+download-images.ps1
+download-images.sh
+
+# OS / editor clutter
+Thumbs.db
+.DS_Store
+desktop.ini
